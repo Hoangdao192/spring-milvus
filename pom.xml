@@ -3,9 +3,33 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.hoangdao</groupId>
-    <artifactId>milvus</artifactId>
+    <artifactId>milvus-spring-boot-3-starter</artifactId>
     <version>0.0.1-SNAPSHOT</version>
+    <name>Milvus Spring Boot 3 Starter</name>
     <packaging>jar</packaging>
+    <url>https://github.com/Hoangdao192/spring-milvus</url>
+
+    <licenses>
+        <license>
+            <name>MIT License</name>
+            <url>https://opensource.org/licenses/MIT</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
+
+    <developers>
+        <developer>
+            <id>nguyendanghoangdao</id>
+            <name>Nguyen Dang Hoang Dao</name>
+            <email>hoangdaonguyendang@gmail.com</email>
+        </developer>
+    </developers>
+
+    <scm>
+        <connection>scm:git:https://github.com/Hoangdao192/spring-milvus.git</connection>
+        <developerConnection>scm:git@github.com/Hoangdao192/spring-milvus.git</developerConnection>
+        <url>https://github.com/Hoangdao192/spring-milvus</url>
+    </scm>
 
     <properties>
         <java.version>21</java.version>
